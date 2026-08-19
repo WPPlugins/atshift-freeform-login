@@ -1,71 +1,30 @@
 === atshift Freeform Login ===
 Contributors: atshift
-Tags: passkey, passwordless, login, custom login, login form
+Tags: login, custom login, login form, passkey, webauthn
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Add passkey login to WordPress, customize the login screen, and place a matching login form anywhere with a shortcode.
+Design a beautiful WordPress login screen and place a matching login form anywhere with a shortcode.
 
 == Description ==
 
-Add passkey login to WordPress without replacing WordPress authentication. Users can sign in with a device's biometric authentication, PIN, or security key, while username and password login remains available as a fallback.
+atshift Freeform Login customizes the standard WordPress login screen without replacing WordPress authentication. It also provides the `[atshift_login]` shortcode for site pages.
 
-= Passkey Login =
+The free plugin includes background colors and images, a site-title brand display, form placement and width, core color controls, responsive fallback, a live preview, the login shortcode, and Jetpack SSO compatibility.
 
-Passkeys provide a simpler alternative to typing a username and password. Because each credential is created for this site, passkeys reduce the risks associated with phishing and password reuse.
+Passkey support is available on PHP 8.3 or newer when the PHP JSON and OpenSSL extensions are enabled and the site uses HTTPS. Localhost is supported for development. The rest of the plugin continues to run on its stated minimum PHP version when the passkey module is unavailable.
 
-* Register, name, review, and remove multiple passkeys from the WordPress profile screen
-* Show registration and last-used dates for each passkey
-* Sign in with a passkey from the standard WordPress login screen
-* Offer the same passkey login through the `[atshift_login]` shortcode
-* Use passkeys synchronized by the device's storage account on other devices, or register additional passkeys as needed
-* Verify registration and login ceremonies on the WordPress server without an external authentication service
+Users can register, name, and remove multiple passkeys from the standard WordPress profile screen. Synced passkeys may also be available on other devices using the same storage account. After the first passkey is registered on the site, a passkey login button appears on the WordPress login screen and in the `[atshift_login]` shortcode. Username and password login remains available as a fallback, so users should keep a long, unique password and store it in a password manager.
 
-When [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) is active, its optional Passkeys field can place the same management controls within the configured profile layout. Credentials and authentication remain managed by atshift Freeform Login.
+When atshift User Profile Fields is active, its optional Passkeys field can place the same management controls within the configured profile layout. Credentials and authentication remain managed by atshift Freeform Login.
 
-Passkeys require PHP 8.3 or newer, the PHP JSON and OpenSSL extensions, and HTTPS. Localhost is supported for development. The design and shortcode features continue to work on PHP 7.4 or newer when the passkey requirements are not met.
+When Jetpack SSO is active, its WordPress.com login UI is styled without replacing Jetpack authentication. The shortcode uses Jetpack automatically and respects Jetpack settings that hide or bypass the local login form. Use `[atshift_login jetpack="hide"]` only when local username and password login remains available.
 
-Password login remains available as a fallback. Accounts should continue to use a long, unique password stored in a password manager.
-
-The bundled WebAuthn and supporting libraries are MIT licensed. Package names and exact versions are recorded in `composer.lock`.
-
-= Login Screen Design =
-
-Customize the standard WordPress login screen while continuing to use WordPress authentication. The free plugin includes:
-
-* Background colors and images
-* A site-title brand display and introductory text
-* Form placement, width, and responsive fallback controls
-* Login form, button, link, and message colors
-* A live preview before applying changes
-* A matching login form for site pages with the `[atshift_login]` shortcode
-* Jetpack SSO compatibility
-
-When Jetpack SSO is active, its WordPress.com login UI is styled without replacing Jetpack authentication. The shortcode uses Jetpack automatically and respects Jetpack settings that hide or bypass the local login form.
-
-== Links ==
-
-* Official website: [upf.at-shift.net/en/freeform-login](https://upf.at-shift.net/en/freeform-login/)
-
-== Pro Add-on ==
-
-The optional Pro add-on extends the design controls provided by the free plugin. It is installed alongside this free base plugin.
-
-Pro adds custom logo images, precise position offsets, transparency, borders, corner radius, and detailed shadow controls. The free plugin remains usable without an add-on.
-
-* Pro add-on: [Upgrade to Pro](https://upf.at-shift.net/en/freeform-login/#pricing)
-
-== Shortcode ==
-
-Use `[atshift_login]` to place a login form styled by this plugin on a site page.
-
-Optional attributes include `redirect`, `show_lost_password`, `remember`, `jetpack`, and `class`.
-
-Use `[atshift_login jetpack="hide"]` only when local username and password login remains available.
+Passkey ceremonies are verified on the WordPress server and do not require an external authentication service. The bundled WebAuthn and supporting libraries are MIT licensed; package names and exact versions are recorded in `composer.lock`.
 
 == Installation ==
 
@@ -76,22 +35,45 @@ Use `[atshift_login jetpack="hide"]` only when local username and password login
 5. Enable login-screen application after reviewing the preview.
 6. On PHP 8.3 or newer, open Users > Profile to register a passkey.
 
-== Screenshots ==
+== Pro Add-on ==
 
-1. Freeform Login settings screen with a live preview and responsive design controls.
+The optional Pro add-on extends the free plugin with custom logo images, precise position offsets, transparency, borders, corner radius, and detailed shadow controls. The free plugin remains usable without an add-on.
 
-== Related Projects ==
-
-* [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) - create configurable WordPress user profile screens and place the Freeform Login Passkeys controls within their layouts.
-* [at-shift Fields](https://wordpress.org/plugins/atshift-fields-maintenance-for-custom-field-suite/) - arrange custom fields for posts and custom post types with a similar field-building experience.
+* Pro add-on: [Upgrade to Pro](https://upf.at-shift.net/en/freeform-login/#pricing)
 
 == Changelog ==
 
+= 2.0.1 =
+* Standardized the plugin action and metadata links shown on the Plugins screen.
+
 = 2.0 =
-* Added server-verified passkey registration and passwordless login for supported PHP 8.3 or newer HTTPS sites.
+* Added server-verified passkey registration and passwordless login on supported PHP 8.3 or newer HTTPS sites.
 * Added profile management for multiple named passkeys with registration and last-used dates.
 * Added passkey login to the WordPress login screen and `[atshift_login]` shortcode alongside the existing password fallback.
-* Added optional placement of Passkeys controls within atshift User Profile Fields profile layouts.
 
-= 1.0.0 =
-* Initial release with responsive login customization, shortcode output, and Jetpack SSO compatibility.
+= 0.9.3-beta.3 =
+* Confirmed compatibility with WordPress 7.1 RC3.
+* Replaced long placement menus with a visual position picker.
+* Added responsive placement controls that switch cleanly between one and two columns.
+* Improved live-preview language visibility and placement labels.
+
+= 0.9.3-beta.2 =
+* Reordered form and background placement options from left to right, with each column arranged from top to bottom.
+* Clarified placement labels in English and Japanese.
+
+= 0.9.3-beta.1 =
+* Added introductory text alignment and site-tagline defaults.
+* Added add-on-aware settings navigation and Pro upgrade links.
+* Improved form placement, background positioning labels, notices, and live-preview cache handling.
+
+= 0.9.2-beta.3 =
+* Added background type controls, introductory text, and a cropped wide-logo option.
+* Improved automatic interaction colors and login-screen compatibility styling.
+* Refined the live preview and grouped conditional settings for clearer editing.
+
+= 0.9.1-beta.1 =
+* Moved the design screen under Settings > atshift Freeform Login.
+* Added product illustration and plugin icon source assets for GitHub and future directory use.
+
+= 0.9.0-beta.1 =
+* Public beta with responsive login customization, shortcode output, and Jetpack SSO compatibility.
