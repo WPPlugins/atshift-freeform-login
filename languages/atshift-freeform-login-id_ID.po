@@ -1,0 +1,760 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: atshift Freeform Login 2.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-14 11:50+0900\n"
+"PO-Revision-Date: 2026-08-24 00:00+0900\n"
+"Last-Translator: @shift\n"
+"Language-Team: Indonesian\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Context-aware AI translation with linguistic review\n"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:511
+msgid "390 × 844 (Standard)"
+msgstr "390 × 844 (Standar)"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:512
+msgid "844 × 390 (Landscape)"
+msgstr "844 × 390 (Lanskap)"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:141
+msgid "Add passkey"
+msgstr "Tambahkan kunci sandi"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:344
+msgid "Apply design to the login screen"
+msgstr "Terapkan desain ke layar log masuk"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:547
+msgid "Back to site"
+msgstr "Kembali ke situs"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:353
+msgid "Background"
+msgstr "Latar belakang"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:268
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:360
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:367
+msgid "Background color"
+msgstr "Warna latar belakang"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:596
+msgid ""
+"Background color and images are available in the free version. Upgrade to "
+"Pro to use a lightweight loop video."
+msgstr "Warna dan gambar latar belakang tersedia dalam versi gratis. Tingkatkan ke Pro untuk menggunakan video berulang yang ringan."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:364
+msgid "Background type"
+msgstr "Jenis latar belakang"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:380
+msgid "Brand"
+msgstr "Merek"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:458
+msgid "Button color"
+msgstr "Warna tombol"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:459
+msgid "Button text color"
+msgstr "Warna teks tombol"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:412
+msgid "Center"
+msgstr "Tengah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:691
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:705
+msgid "Center - Bottom edge"
+msgstr "Tengah - Tepi bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:686
+msgid "Center - Lower-center"
+msgstr "Tengah - Agak ke bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:671
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:703
+msgid "Center - Top edge"
+msgstr "Tengah - Tepi atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:676
+msgid "Center - Upper-center"
+msgstr "Tengah - Agak ke atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:681
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:704
+msgid "Center of screen"
+msgstr "Tengah layar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:552
+msgid "Change"
+msgstr "Ubah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:446
+msgid ""
+"Choose labels or placeholders and set the colors used for text, links, and "
+"the login button."
+msgstr "Pilih label atau placeholder, lalu atur warna yang digunakan untuk teks, tautan, dan tombol log masuk."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:468
+msgid "Choose whether the form has a shadow."
+msgstr "Pilih apakah formulir memiliki bayangan."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:381
+msgid ""
+"Choose whether the site title appears above the login form and set its color."
+msgstr "Pilih apakah judul situs ditampilkan di atas formulir log masuk, lalu atur warnanya."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:372
+msgid "Contain"
+msgstr "Muat seluruh gambar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:372
+msgid "Cover"
+msgstr "Penuhi"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:63
+msgid "Creating passkey..."
+msgstr "Membuat kunci sandi..."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:67
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:127
+msgid "Delete"
+msgstr "Hapus"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:68
+msgid "Delete this passkey?"
+msgstr "Hapus kunci sandi ini?"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:326
+msgid "Design your login, your way."
+msgstr "Rancang layar log masuk sesuai keinginan Anda."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:493
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:500
+msgid "Desktop"
+msgstr "Desktop"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:371
+msgid "Display position"
+msgstr "Posisi tampilan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:372
+msgid "Display size"
+msgstr "Ukuran tampilan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:398
+msgid "Displayed in a 4:1 frame. Tall images are cropped from the center."
+msgstr "Ditampilkan dalam bingkai 4:1. Gambar yang tinggi dipangkas dari bagian tengah."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:389
+msgid "Do not show"
+msgstr "Jangan tampilkan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:471
+msgid "Drop shadow"
+msgstr "Bayangan jatuh"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:475
+msgid "Enable drop shadow"
+msgstr "Aktifkan bayangan jatuh"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:269
+msgid "Fallback background color"
+msgstr "Warna latar belakang cadangan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:449
+msgid "Field labels"
+msgstr "Label kolom"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:438
+msgid "Form background"
+msgstr "Latar belakang formulir"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:435
+msgid "Form background and border"
+msgstr "Latar belakang dan garis tepi formulir"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:422
+msgid "Form placement and size"
+msgstr "Penempatan dan ukuran formulir"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:650
+msgid "Form position"
+msgstr "Posisi formulir"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:426
+msgid "Form width"
+msgstr "Lebar formulir"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:600
+msgid ""
+"Free accepts a wide logo image in a fixed 4:1 frame; images with a different "
+"height are cropped from the center. Pro preserves wide and tall image ratios "
+"and lets you adjust the logo width."
+msgstr "Versi gratis menerima gambar logo lebar dalam bingkai tetap 4:1; gambar dengan tinggi berbeda dipangkas dari bagian tengah. Pro mempertahankan rasio gambar lebar maupun tinggi dan memungkinkan Anda menyesuaikan lebar logo."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:612
+msgid ""
+"Free automatically adjusts link and button colors for hover and pressed "
+"states. Pro lets you choose each interaction color and hide the language "
+"selector on the login screen."
+msgstr "Versi gratis secara otomatis menyesuaikan warna tautan dan tombol saat kursor diarahkan atau tombol ditekan. Pro memungkinkan Anda memilih warna untuk setiap interaksi dan menyembunyikan pemilih bahasa di layar log masuk."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:361
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:369
+msgid "Image"
+msgstr "Gambar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:403
+msgid "Introductory text"
+msgstr "Teks pengantar"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:213
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:328
+msgid "Invalid passkey request."
+msgstr "Permintaan kunci sandi tidak valid."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:228
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:353
+msgid "Invalid passkey response."
+msgstr "Respons kunci sandi tidak valid."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-jetpack.php:147
+msgid ""
+"Jetpack SSO currently redirects the login screen directly to WordPress.com. "
+"This login screen design is not shown during that redirect."
+msgstr "Jetpack SSO saat ini mengalihkan layar log masuk langsung ke WordPress.com. Desain layar log masuk ini tidak ditampilkan selama pengalihan tersebut."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-jetpack.php:150
+msgid ""
+"Jetpack SSO is set to use WordPress.com login only. The local username and "
+"password fields are hidden, and the WordPress.com login area uses this "
+"design."
+msgstr "Jetpack SSO diatur untuk hanya menggunakan log masuk WordPress.com. Kolom nama pengguna dan kata sandi lokal disembunyikan, dan area log masuk WordPress.com menggunakan desain ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-jetpack.php:153
+msgid ""
+"Jetpack SSO was detected. The local login and WordPress.com login areas both "
+"use this design."
+msgstr "Jetpack SSO terdeteksi. Area log masuk lokal dan WordPress.com sama-sama menggunakan desain ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-jetpack.php:160
+msgid "Jetpack SSO:"
+msgstr "Jetpack SSO:"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:551
+msgid "Language"
+msgstr "Bahasa"
+
+#. translators: %s: date and time when the passkey was last used.
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:132
+#, php-format
+msgid "Last used: %s"
+msgstr "Terakhir digunakan: %s"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:135
+msgid "Last used: Never"
+msgstr "Terakhir digunakan: Belum pernah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:411
+msgid "Left"
+msgstr "Kiri"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:689
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:702
+msgid "Left side - Bottom edge"
+msgstr "Sisi kiri - Tepi bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:679
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:701
+msgid "Left side - Center"
+msgstr "Sisi kiri - Tengah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:684
+msgid "Left side - Lower-center"
+msgstr "Sisi kiri - Agak ke bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:669
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:700
+msgid "Left side - Top edge"
+msgstr "Sisi kiri - Tepi atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:674
+msgid "Left side - Upper-center"
+msgstr "Sisi kiri - Agak ke atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:690
+msgid "Left-center - Bottom edge"
+msgstr "Kiri-tengah - Tepi bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:680
+msgid "Left-center - Center"
+msgstr "Kiri-tengah - Tengah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:685
+msgid "Left-center - Lower-center"
+msgstr "Kiri-tengah - Agak ke bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:670
+msgid "Left-center - Top edge"
+msgstr "Kiri-tengah - Tepi atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:675
+msgid "Left-center - Upper-center"
+msgstr "Kiri-tengah - Agak ke atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:457
+msgid "Link color"
+msgstr "Warna tautan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:538
+msgid "Log In"
+msgstr "Log Masuk"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-jetpack.php:119
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:527
+msgid "Log in with WordPress.com"
+msgstr "Log masuk dengan WordPress.com"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php:120
+msgid "Log in with a passkey"
+msgstr "Log masuk dengan kunci sandi"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:65
+msgid "Log out"
+msgstr "Log Keluar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:329
+msgid "Login design settings saved."
+msgstr "Pengaturan desain log masuk disimpan."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:379
+msgid "Login is not available for this account."
+msgstr "Log masuk tidak tersedia untuk akun ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:392
+msgid "Logo"
+msgstr "Logo"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:115
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:545
+msgid "Lost your password?"
+msgstr "Lupa kata sandi?"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:495
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:510
+msgid "Mobile"
+msgstr "Ponsel"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:69
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:135
+msgid "No passkeys are registered for this account."
+msgstr "Belum ada kunci sandi yang terdaftar untuk akun ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:123
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:530
+msgid "Or"
+msgstr "Atau"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:372
+msgid "Original size"
+msgstr "Ukuran asli"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:71
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:107
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:487
+#: includes/passkeys/class-atshift-freeform-login-passkey-storage.php:78
+msgid "Passkey"
+msgstr "Kunci sandi"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:65
+msgid "Passkey deleted."
+msgstr "Kunci sandi dihapus."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-environment.php:66
+msgid "Passkey dependencies are not installed."
+msgstr "Dependensi kunci sandi belum terpasang."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:304
+msgid "Passkey login could not be started."
+msgstr "Log masuk dengan kunci sandi tidak dapat dimulai."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php:102
+msgid "Passkey login failed."
+msgstr "Log masuk dengan kunci sandi gagal."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:274
+msgid "Passkey login is not available."
+msgstr "Log masuk dengan kunci sandi tidak tersedia."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:70
+msgid "Passkey name"
+msgstr "Nama kunci sandi"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:260
+msgid "Passkey not found."
+msgstr "Kunci sandi tidak ditemukan."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:66
+msgid "Passkey operation failed."
+msgstr "Operasi kunci sandi gagal."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:64
+msgid "Passkey registered."
+msgstr "Kunci sandi terdaftar."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:187
+msgid "Passkey registration could not be started."
+msgstr "Pendaftaran kunci sandi tidak dapat dimulai."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:93
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:96
+msgid "Passkeys"
+msgstr "Kunci sandi"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-environment.php:73
+msgid "Passkeys are unavailable on this server."
+msgstr "Kunci sandi tidak tersedia di server ini."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-environment.php:70
+msgid "Passkeys require HTTPS, except on localhost during development."
+msgstr "Kunci sandi memerlukan HTTPS, kecuali di localhost selama pengembangan."
+
+#. translators: %s: required PHP version.
+#: includes/passkeys/class-atshift-freeform-login-passkey-environment.php:56
+#, php-format
+msgid "Passkeys require PHP %s or newer."
+msgstr "Kunci sandi memerlukan PHP %s atau yang lebih baru."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-environment.php:62
+msgid "Passkeys require the PHP JSON and OpenSSL extensions."
+msgstr "Kunci sandi memerlukan ekstensi PHP JSON dan OpenSSL."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:152
+#: atshift-freeform-login/includes/class-atshift-freeform-login-screen.php:55
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:535
+msgid "Password"
+msgstr "Kata Sandi"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:120
+msgid ""
+"Password login remains available after you register a passkey. To keep your "
+"account secure, use a long, strong password that you do not reuse on other "
+"services, and store it in a password manager."
+msgstr "Log masuk dengan kata sandi tetap tersedia setelah Anda mendaftarkan kunci sandi. Untuk menjaga keamanan akun, gunakan kata sandi yang panjang dan kuat, jangan gunakan kembali kata sandi tersebut di layanan lain, dan simpan kata sandi tersebut di pengelola kata sandi."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:648
+msgid "Position"
+msgstr "Posisi"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:488
+msgid "Preview"
+msgstr "Pratinjau"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:492
+msgid "Preview device"
+msgstr "Perangkat pratinjau"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:489
+msgid "Preview using representative screen sizes."
+msgstr "Lihat pratinjau pada ukuran layar yang umum."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:548
+msgid "Privacy Policy"
+msgstr "Kebijakan Privasi"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:660
+msgid "Pro unlocks the intermediate positions."
+msgstr "Pro membuka pilihan posisi perantara."
+
+#. translators: %s: passkey registration date.
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:118
+#, php-format
+msgid "Registered: %s"
+msgstr "Terdaftar: %s"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:79
+msgid "Registered: Just now"
+msgstr "Terdaftar: Baru saja"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:126
+msgid "Registered passkeys"
+msgstr "Kunci sandi terdaftar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:537
+msgid "Remember Me"
+msgstr "Ingat saya"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:818
+msgid "Remove"
+msgstr "Hapus"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:413
+msgid "Right"
+msgstr "Kanan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:693
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:708
+msgid "Right side - Bottom edge"
+msgstr "Sisi kanan - Tepi bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:683
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:707
+msgid "Right side - Center"
+msgstr "Sisi kanan - Tengah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:688
+msgid "Right side - Lower-center"
+msgstr "Sisi kanan - Agak ke bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:673
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:706
+msgid "Right side - Top edge"
+msgstr "Sisi kanan - Tepi atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:678
+msgid "Right side - Upper-center"
+msgstr "Sisi kanan - Agak ke atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:692
+msgid "Right-center - Bottom edge"
+msgstr "Kanan-tengah - Tepi bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:682
+msgid "Right-center - Center"
+msgstr "Kanan-tengah - Tengah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:687
+msgid "Right-center - Lower-center"
+msgstr "Kanan-tengah - Agak ke bawah"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:672
+msgid "Right-center - Top edge"
+msgstr "Kanan-tengah - Tepi atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:677
+msgid "Right-center - Upper-center"
+msgstr "Kanan-tengah - Agak ke atas"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:346
+msgid "Save changes"
+msgstr "Simpan perubahan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:498
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:499
+msgid "Screen size"
+msgstr "Ukuran layar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:266
+msgid "Select a loop video"
+msgstr "Pilih video berulang"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:264
+msgid "Select an image"
+msgstr "Pilih gambar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:809
+msgid "Select image"
+msgstr "Pilih gambar"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:809
+msgid "Select video"
+msgstr "Pilih video"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:354
+msgid "Set the background color and image for the entire login screen."
+msgstr "Atur warna dan gambar latar belakang untuk seluruh layar log masuk."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:436
+msgid "Set the form background color."
+msgstr "Atur warna latar belakang formulir."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:423
+msgid "Set the login form position and width."
+msgstr "Atur posisi dan lebar formulir log masuk."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login.php:69
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:212
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:213
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:111
+msgid "Set passkeys"
+msgstr "Atur kunci sandi"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:467
+msgid "Shadow"
+msgstr "Bayangan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:387
+msgid "Site title"
+msgstr "Judul situs"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:395
+msgid "Site title color"
+msgstr "Warna judul situs"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:494
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:506
+msgid "Tablet"
+msgstr "Tablet"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:408
+msgid "Text alignment"
+msgstr "Perataan teks"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:445
+msgid "Text and buttons"
+msgstr "Teks dan tombol"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:456
+msgid "Text color"
+msgstr "Warna teks"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:404
+msgid "Text width"
+msgstr "Lebar teks"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:239
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:367
+msgid "The passkey could not be verified."
+msgstr "Kunci sandi tidak dapat diverifikasi."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:334
+msgid "The passkey login request expired. Please try again."
+msgstr "Permintaan log masuk dengan kunci sandi telah kedaluwarsa. Silakan coba lagi."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:219
+msgid "The passkey registration request expired. Please try again."
+msgstr "Permintaan pendaftaran kunci sandi telah kedaluwarsa. Silakan coba lagi."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:341
+msgid "The selected passkey is not registered on this site."
+msgstr "Kunci sandi yang dipilih tidak terdaftar di situs ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:403
+msgid ""
+"The site tagline is used initially. You can replace it here, or leave it "
+"blank to hide the text."
+msgstr "Slogan situs digunakan sebagai teks awal. Anda dapat menggantinya di sini atau membiarkannya kosong untuk menyembunyikan teks."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:71
+msgid "This device's passkey"
+msgstr "Kunci sandi perangkat ini"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php:100
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:62
+msgid "This browser does not support passkeys."
+msgstr "Peramban ini tidak mendukung kunci sandi."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:278
+msgid "This site requires WordPress.com login."
+msgstr "Situs ini mewajibkan log masuk melalui WordPress.com."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:282
+msgid "Too many passkey requests. Please wait and try again."
+msgstr "Terlalu banyak permintaan kunci sandi. Harap tunggu, lalu coba lagi."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login.php:84
+msgid "Upgrade to Pro"
+msgstr "Tingkatkan ke Pro"
+
+#: includes/class-atshift-freeform-login.php
+msgid "Translate"
+msgstr "Terjemahkan"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:608
+msgid ""
+"Upgrade to Pro to add a glass panel, rectangle, vertical band, or horizontal "
+"band behind the form, and adjust opacity, corner radius, and border styling."
+msgstr "Tingkatkan ke Pro untuk menambahkan panel kaca, persegi panjang, pita vertikal, atau pita horizontal di belakang formulir, serta menyesuaikan opasitas, radius sudut, dan gaya garis tepi."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:616
+msgid ""
+"Upgrade to Pro to adjust shadow position, blur, spread, color, and opacity."
+msgstr "Tingkatkan ke Pro untuk menyesuaikan posisi, keburaman, sebaran, warna, dan opasitas bayangan."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:604
+msgid ""
+"Upgrade to Pro to fine-tune the horizontal and vertical position in pixels."
+msgstr "Tingkatkan ke Pro untuk menyempurnakan posisi horizontal dan vertikal dalam satuan piksel."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:453
+msgid "Use placeholders"
+msgstr "Gunakan placeholder"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:265
+msgid "Use this image"
+msgstr "Gunakan gambar ini"
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:267
+msgid "Use this video"
+msgstr "Gunakan video ini"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:156
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:373
+msgid "User not found."
+msgstr "Pengguna tidak ditemukan."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:151
+#: atshift-freeform-login/includes/class-atshift-freeform-login-screen.php:54
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:534
+msgid "Username / Email"
+msgstr "Nama Pengguna / Email"
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:146
+msgid "Users must add passkeys from their own profile screen."
+msgstr "Pengguna harus menambahkan kunci sandi dari layar profil mereka sendiri."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-login.php:101
+msgid "Waiting for your passkey..."
+msgstr "Menunggu Anda menggunakan kunci sandi..."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:388
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:397
+msgid "Wide logo image"
+msgstr "Gambar logo lebar"
+
+#. translators: %s: Display name of the currently logged-in user.
+#: atshift-freeform-login/includes/class-atshift-freeform-login-shortcode.php:63
+#, php-format
+msgid "You are logged in as %s."
+msgstr "Anda telah log masuk sebagai %s."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:287
+msgid "You are not allowed to manage these settings."
+msgstr "Anda tidak diizinkan mengelola pengaturan ini."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-profile.php:105
+msgid ""
+"Passkeys are a new way to sign in using biometric authentication and other "
+"security features on your device instead of entering a username and "
+"password. They reduce the risk of entering a password on a fake site or "
+"reusing the same password across services. Start by registering a device you "
+"use regularly. Passkeys synced to the same storage account can be used on "
+"your other devices, and you can add more than one when needed."
+msgstr "Kunci sandi adalah cara baru untuk log masuk dengan autentikasi biometrik dan fitur keamanan lain di perangkat Anda, tanpa memasukkan nama pengguna dan kata sandi. Kunci sandi mengurangi risiko memasukkan kata sandi di situs palsu atau menggunakan kembali kata sandi yang sama di berbagai layanan. Mulailah dengan mendaftarkan perangkat yang rutin Anda gunakan. Kunci sandi yang disinkronkan ke akun penyimpanan yang sama dapat digunakan di perangkat Anda yang lain, dan Anda dapat menambahkan lebih dari satu bila diperlukan."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:123
+msgid "You can only register passkeys for your own account."
+msgstr "Anda hanya dapat mendaftarkan kunci sandi untuk akun Anda sendiri."
+
+#: includes/passkeys/class-atshift-freeform-login-passkey-rest.php:139
+msgid "You cannot delete this passkey."
+msgstr "Anda tidak dapat menghapus kunci sandi ini."
+
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:202
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:203
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:222
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:223
+#: atshift-freeform-login/includes/class-atshift-freeform-login-settings.php:325
+msgid "atshift Freeform Login"
+msgstr "atshift Freeform Login"
