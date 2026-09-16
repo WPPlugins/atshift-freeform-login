@@ -4,7 +4,7 @@ Tags: login, custom login, login form, passkey, webauthn
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.4
+Stable tag: 2.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,7 +77,7 @@ The optional Pro add-on extends the free plugin with custom logo images, precise
 
 You can try the complete Pro design controls on one site for seven days without entering card details. The trial does not renew or charge automatically. When it ends, only Pro design controls stop; Free login, passkeys, Free settings, and saved Pro design values remain intact. A purchased license re-enables the saved Pro design.
 
-* Pro add-on: [Try Pro for 7 days or purchase](https://plugins.at-shift.net/en/trial/?product=freeform-login)
+* Pro add-on: [Try Pro for 7 days or purchase](https://plugins.at-shift.net/freeform-login/pro/)
 
 == Related Projects ==
 
@@ -93,6 +93,9 @@ You can try the complete Pro design controls on one site for seven days without 
 4. The visual design editor provides grouped controls and responsive previews before login-screen changes are enabled.
 
 == Changelog ==
+
+= 2.4.1 =
+* Updated the Plugins screen, settings guidance, and documentation links to open the dedicated Freeform Login Pro page.
 
 = 2.4 =
 * Added a seven-day Freeform Login Pro trial path across the Plugins screen, settings guidance, and official website.
